@@ -1,0 +1,121 @@
+order_id,order_date,region,product,category,customer_id,quantity,unit_price_omr
+1,2026-11-04,Salalah,Rice 5kg,Grocery,C016,12,4.5
+2,2026-09-05,Muscat,Cooking Oil 1L,Grocery,C028,11,2.8
+3,2026-09-01,Sohar,Cooking Oil 1L,Grocery,C033,4,2.8
+4,2026-11-01,Nizwa,Detergent,Household,C015,12,5.1
+5,2026-10-19,Sohar,Soap Pack,Household,C028,1,1.9
+6,2026-10-09,Salalah,Dates 1kg,Grocery,C007,4,3.2
+7,2026-09-13,Salalah,Cooking Oil 1L,Grocery,C017,6,2.8
+8,2026-09-24,Muscat,Tea 500g,Beverages,C025,9,3.6
+9,2026-09-18,Salalah,Soap Pack,Household,C013,11,1.9
+10,2026-11-03,Sohar,Rice 5kg,Grocery,C019,11,4.5
+11,2026-09-28,Nizwa,Detergent,Household,C018,2,5.1
+12,2026-10-21,Salalah,Notebook,Stationery,C023,3,1.2
+13,2026-09-22,Muscat,Soap Pack,Household,C011,12,1.9
+14,2026-11-24,Nizwa,Detergent,Household,C025,3,5.1
+15,2026-10-21,Salalah,Detergent,Household,C004,11,5.1
+16,2026-09-27,Nizwa,Rice 5kg,Grocery,C018,6,4.5
+17,2026-09-07,Nizwa,Notebook,Stationery,C026,4,1.2
+18,2026-11-15,Sohar,Dates 1kg,Grocery,C016,5,3.2
+19,2026-11-18,Nizwa,Soap Pack,Household,C026,12,1.9
+20,2026-10-08,Nizwa,Dates 1kg,Grocery,C006,9,3.2
+21,2026-09-28,Sohar,Cooking Oil 1L,Grocery,C028,3,2.8
+22,2026-11-03,Nizwa,Water 24-pack,Beverages,C034,7,2.4
+23,2026-10-18,Muscat,Rice 5kg,Grocery,C035,11,4.5
+24,2026-10-25,Salalah,Notebook,Stationery,C028,2,1.2
+25,2026-09-15,Salalah,Rice 5kg,Grocery,C033,12,4.5
+26,2026-09-17,Salalah,Cooking Oil 1L,Grocery,C033,11,2.8
+27,2026-11-07,Sohar,Dates 1kg,Grocery,C035,6,3.2
+28,2026-11-01,Muscat,Notebook,Stationery,C008,8,1.2
+29,2026-10-27,Muscat,Soap Pack,Household,C016,4,1.9
+30,2026-11-03,Nizwa,Cooking Oil 1L,Grocery,C005,12,2.8
+31,2026-11-25,Nizwa,Dates 1kg,Grocery,C011,3,3.2
+32,2026-10-17,Sohar,Water 24-pack,Beverages,C020,4,2.4
+33,2026-10-22,Nizwa,Notebook,Stationery,C008,8,1.2
+34,2026-09-08,Muscat,Cooking Oil 1L,Grocery,C015,6,2.8
+35,2026-11-08,Muscat,Rice 5kg,Grocery,C015,2,4.5
+36,2026-09-02,Sohar,Notebook,Stationery,C018,2,1.2
+37,2026-11-16,Sohar,Detergent,Household,C031,9,5.1
+38,2026-09-26,Sohar,Tea 500g,Beverages,C007,7,3.6
+39,2026-09-22,Nizwa,Water 24-pack,Beverages,C027,6,2.4
+40,2026-10-28,Muscat,Rice 5kg,Grocery,C004,11,4.5
+41,2026-10-24,Sohar,Notebook,Stationery,C013,2,1.2
+42,2026-09-18,Nizwa,Tea 500g,Beverages,C012,3,3.6
+43,2026-10-15,Nizwa,Detergent,Household,C007,2,5.1
+44,2026-09-21,Sohar,Rice 5kg,Grocery,C011,2,4.5
+45,2026-10-16,Nizwa,Tea 500g,Beverages,C004,4,3.6
+46,2026-09-13,Salalah,Rice 5kg,Grocery,C030,7,4.5
+47,2026-10-14,Sohar,Tea 500g,Beverages,C019,3,3.6
+48,2026-09-02,Salalah,Rice 5kg,Grocery,C004,12,4.5
+49,2026-09-19,Sohar,Tea 500g,Beverages,C004,9,3.6
+50,2026-11-03,Muscat,Dates 1kg,Grocery,C016,2,3.2
+51,2026-10-04,Muscat,Detergent,Household,C006,10,5.1
+52,2026-10-22,Sohar,Notebook,Stationery,C021,5,1.2
+53,2026-09-09,Salalah,Water 24-pack,Beverages,C030,3,2.4
+54,2026-10-25,Nizwa,Cooking Oil 1L,Grocery,C007,1,2.8
+55,2026-09-18,Salalah,Detergent,Household,C009,9,5.1
+56,2026-10-03,Salalah,Detergent,Household,C011,6,5.1
+57,2026-10-27,Muscat,Soap Pack,Household,C020,10,1.9
+58,2026-11-04,Muscat,Dates 1kg,Grocery,C007,5,3.2
+59,2026-11-18,Salalah,Dates 1kg,Grocery,C014,5,3.2
+60,2026-11-11,Salalah,Detergent,Household,C033,11,5.1
+61,2026-10-09,Nizwa,Rice 5kg,Grocery,C018,2,4.5
+62,2026-09-01,Salalah,Notebook,Stationery,C011,3,1.2
+63,2026-11-15,Muscat,Water 24-pack,Beverages,C008,9,2.4
+64,2026-09-23,Muscat,Dates 1kg,Grocery,C024,9,3.2
+65,2026-11-18,Sohar,Dates 1kg,Grocery,C003,7,3.2
+66,2026-10-12,Sohar,Rice 5kg,Grocery,C016,6,4.5
+67,2026-11-04,Nizwa,Notebook,Stationery,C010,9,1.2
+68,2026-09-28,Nizwa,Dates 1kg,Grocery,C002,3,3.2
+69,2026-09-24,Sohar,Notebook,Stationery,C018,7,1.2
+70,2026-09-26,Muscat,Cooking Oil 1L,Grocery,C031,7,2.8
+71,2026-09-07,Salalah,Tea 500g,Beverages,C015,6,3.6
+72,2026-09-01,Salalah,Detergent,Household,C018,7,5.1
+73,2026-09-25,Nizwa,Soap Pack,Household,C035,6,1.9
+74,2026-10-01,Sohar,Cooking Oil 1L,Grocery,C017,5,2.8
+75,2026-09-04,Salalah,Water 24-pack,Beverages,C028,6,2.4
+76,2026-11-17,Sohar,Cooking Oil 1L,Grocery,C017,7,2.8
+77,2026-09-23,Sohar,Water 24-pack,Beverages,C024,1,2.4
+78,2026-10-03,Salalah,Notebook,Stationery,C008,10,1.2
+79,2026-11-10,Nizwa,Soap Pack,Household,C021,11,1.9
+80,2026-10-23,Sohar,Soap Pack,Household,C013,9,1.9
+81,2026-10-22,Sohar,Water 24-pack,Beverages,C020,11,2.4
+82,2026-10-18,Salalah,Rice 5kg,Grocery,C014,5,4.5
+83,2026-10-26,Nizwa,Notebook,Stationery,C029,8,1.2
+84,2026-11-07,Sohar,Tea 500g,Beverages,C006,12,3.6
+85,2026-10-17,Sohar,Notebook,Stationery,C020,2,1.2
+86,2026-09-26,Muscat,Detergent,Household,C003,3,5.1
+87,2026-09-16,Nizwa,Cooking Oil 1L,Grocery,C013,8,2.8
+88,2026-11-23,Nizwa,Water 24-pack,Beverages,C016,8,2.4
+89,2026-09-21,Nizwa,Rice 5kg,Grocery,C015,2,4.5
+90,2026-09-26,Sohar,Tea 500g,Beverages,C008,1,3.6
+91,2026-10-05,Salalah,Tea 500g,Beverages,C029,11,3.6
+92,2026-11-27,Nizwa,Water 24-pack,Beverages,C011,9,2.4
+93,2026-11-28,Salalah,Tea 500g,Beverages,C016,8,3.6
+94,2026-11-09,Sohar,Tea 500g,Beverages,C018,11,3.6
+95,2026-10-03,Salalah,Soap Pack,Household,C022,4,1.9
+96,2026-10-18,Sohar,Cooking Oil 1L,Grocery,C015,3,2.8
+97,2026-10-23,Sohar,Dates 1kg,Grocery,C005,12,3.2
+98,2026-10-14,Nizwa,Notebook,Stationery,C027,9,1.2
+99,2026-09-07,Muscat,Water 24-pack,Beverages,C025,7,2.4
+100,2026-10-01,Nizwa,Notebook,Stationery,C027,5,1.2
+101,2026-11-24,Sohar,Detergent,Household,C018,8,5.1
+102,2026-10-16,Salalah,Rice 5kg,Grocery,C026,7,4.5
+103,2026-11-06,Muscat,Tea 500g,Beverages,C026,3,3.6
+104,2026-11-19,Nizwa,Rice 5kg,Grocery,C009,2,4.5
+105,2026-10-06,Nizwa,Rice 5kg,Grocery,C021,5,4.5
+106,2026-09-15,Nizwa,Notebook,Stationery,C018,6,1.2
+107,2026-10-09,Muscat,Cooking Oil 1L,Grocery,C035,8,2.8
+108,2026-09-12,Muscat,Detergent,Household,C003,11,5.1
+109,2026-09-08,Sohar,Detergent,Household,C016,1,5.1
+110,2026-09-16,Sohar,Cooking Oil 1L,Grocery,C030,10,2.8
+111,2026-11-09,Muscat,Notebook,Stationery,C011,3,1.2
+112,2026-10-04,Nizwa,Rice 5kg,Grocery,C026,5,4.5
+113,2026-11-07,Sohar,Cooking Oil 1L,Grocery,C007,10,2.8
+114,2026-11-25,Muscat,Soap Pack,Household,C003,11,1.9
+115,2026-10-18,Salalah,Water 24-pack,Beverages,C005,11,2.4
+116,2026-11-21,Nizwa,Notebook,Stationery,C032,1,1.2
+117,2026-09-14,Nizwa,Notebook,Stationery,C010,11,1.2
+118,2026-10-06,Nizwa,Soap Pack,Household,C030,10,1.9
+119,2026-10-27,Sohar,Soap Pack,Household,C006,6,1.9
+120,2026-10-15,Nizwa,Detergent,Household,C022,8,5.1
